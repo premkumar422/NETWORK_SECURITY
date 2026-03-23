@@ -1,0 +1,2 @@
+[ 2026-03-23 21:45:06,151 ] 18 root - INFO - Logging has started
+[ 2026-03-23 21:45:06,151 ] 24 root - ERROR - Error occurred in python script name [/Users/kothapallipremkumar/Desktop/MLOPS/NETWORKSECURITY/networksecurity/exception/exception.py] line number [20] error message [division by zero]
